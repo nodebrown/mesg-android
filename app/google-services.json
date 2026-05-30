@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "607211037938",
+    "project_id": "mesgappfirebase",
+    "storage_bucket": "mesgappfirebase.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:607211037938:android:ecdfeb1bcf71f9fe5c1c6b",
+        "android_client_info": {
+          "package_name": "com.lacosec.mesg"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDy2Lz3oO32gS1xq7Yw2xa6GqX678qxsO0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
